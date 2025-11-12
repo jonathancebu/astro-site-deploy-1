@@ -1,0 +1,25 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Apples</title>
+  </head>
+  <body>
+    <header>Astro Simple Site</header>
+    <main><slot /></main>
+    <footer>This is a demo from CSCIE-12.</footer>
+  </body>
+</html>
+
+<style is:global>
+  body {
+    font-family: arial, helvetica, sans-serif;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  header { font-size: 3rem; margin-bottom: 1rem;}
+  footer { margin-top: 1rem; padding-top: 1rem; border-top: 2px solid black;}
+</style>

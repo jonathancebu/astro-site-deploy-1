@@ -1,0 +1,17 @@
+{
+  "name": "apples-astro-and-vue",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "deploy" : "rsync -avz --delete ./dist/ cs12students:./test.dph445.students.cs12.net/",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/vue": "^5.1.3",
+    "astro": "^5.15.4",
+    "vue": "^3.5.24"
+  }
+}
